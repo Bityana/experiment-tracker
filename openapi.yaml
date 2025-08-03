@@ -1,0 +1,33 @@
+openapi: "3.0.0"
+info:
+  title: Experiment Tracker API
+  version: "1.0.0"
+paths:
+  /experiments:
+    get:
+      summary: List experiments
+      responses:
+        '200':
+          description: OK
+    post:
+      summary: Create experiment
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ExperimentIn'
+      responses:
+        '201':
+          description: Created
+components:
+  schemas:
+    ExperimentIn:
+      type: object
+      properties:
+        name:
+          type: string
+        params:
+          type: object
+        metrics:
+          type: object

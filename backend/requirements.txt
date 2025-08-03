@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-Login
+celery
+redis
+flask-restx
+pydantic
+psycopg2-binary
